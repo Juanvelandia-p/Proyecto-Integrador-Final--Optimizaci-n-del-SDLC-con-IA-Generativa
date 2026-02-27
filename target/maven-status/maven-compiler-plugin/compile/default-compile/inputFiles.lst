@@ -1,0 +1,15 @@
+C:\Users\USUARIO\Documents\Universidad\SWNT\Lab 4\src\main\java\com\example\predictiveapi\config\SecurityHeadersFilter.java
+C:\Users\USUARIO\Documents\Universidad\SWNT\Lab 4\src\main\java\com\example\predictiveapi\controller\HealthController.java
+C:\Users\USUARIO\Documents\Universidad\SWNT\Lab 4\src\main\java\com\example\predictiveapi\controller\PredictionController.java
+C:\Users\USUARIO\Documents\Universidad\SWNT\Lab 4\src\main\java\com\example\predictiveapi\dto\PredictionRequest.java
+C:\Users\USUARIO\Documents\Universidad\SWNT\Lab 4\src\main\java\com\example\predictiveapi\dto\PredictionResponse.java
+C:\Users\USUARIO\Documents\Universidad\SWNT\Lab 4\src\main\java\com\example\predictiveapi\exception\ApiError.java
+C:\Users\USUARIO\Documents\Universidad\SWNT\Lab 4\src\main\java\com\example\predictiveapi\exception\GlobalExceptionHandler.java
+C:\Users\USUARIO\Documents\Universidad\SWNT\Lab 4\src\main\java\com\example\predictiveapi\exception\PredictionProcessingException.java
+C:\Users\USUARIO\Documents\Universidad\SWNT\Lab 4\src\main\java\com\example\predictiveapi\PredictiveApiApplication.java
+C:\Users\USUARIO\Documents\Universidad\SWNT\Lab 4\src\main\java\com\example\predictiveapi\service\domain\PredictionCalculator.java
+C:\Users\USUARIO\Documents\Universidad\SWNT\Lab 4\src\main\java\com\example\predictiveapi\service\domain\RiskLevelPolicy.java
+C:\Users\USUARIO\Documents\Universidad\SWNT\Lab 4\src\main\java\com\example\predictiveapi\service\domain\ThresholdRiskLevelPolicy.java
+C:\Users\USUARIO\Documents\Universidad\SWNT\Lab 4\src\main\java\com\example\predictiveapi\service\domain\TrendBasedPredictionCalculator.java
+C:\Users\USUARIO\Documents\Universidad\SWNT\Lab 4\src\main\java\com\example\predictiveapi\service\impl\PredictionServiceImpl.java
+C:\Users\USUARIO\Documents\Universidad\SWNT\Lab 4\src\main\java\com\example\predictiveapi\service\PredictionService.java
